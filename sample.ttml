@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<tt xml:lang="en" xmlns="http://www.w3.org/ns/ttml" xmlns:tts="http://www.w3.org/ns/ttml#styling">
+  <head>
+    <styling>
+      <style xml:id="defaultStyle" tts:fontSize="16px" tts:fontFamily="Arial" tts:color="white"/>
+    </styling>
+  </head>
+  <body>
+    <div>
+      <p begin="00:00:01.000" end="00:00:04.000">
+        Hello and welcome to this presentation.
+      </p>
+      <p begin="00:00:05.000" end="00:00:08.000">
+        Today we'll be discussing <span tts:fontWeight="bold">important topics</span>.
+      </p>
+      <p begin="00:00:09.000" end="00:00:12.000">
+        This is a multi-line subtitle<br/>
+        that spans two lines.
+      </p>
+      <p begin="00:00:13.000" end="00:00:16.000">
+        Thank you for your attention.
+      </p>
+    </div>
+  </body>
+</tt>
